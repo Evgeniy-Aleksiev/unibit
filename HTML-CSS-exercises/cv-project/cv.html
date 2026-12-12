@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Made by Evgeniy Aleksiev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cv">
+    <!-- shared header, injected by layout.js -->
+    <div id="site-header" class="site-header-bar no-print"></div>
+    <main class="cv-page">
+        <div class="container">
+            <div id="empty-state" class="empty-state" hidden>
+                <h1>No CV yet</h1>
+                <p>Fill in the form first — once generated, your CV will appear here.</p>
+                <a href="form.html" class="btn btn-accent">Go to the form</a>
+            </div>
+
+            <article class="cv-sheet" id="cv-sheet" hidden>
+                <header class="cv-head">
+                    <div class="cv-photo" id="cv-photo"></div>
+                    <div>
+                        <h1 id="cv-name">Full Name</h1>
+                        <p class="cv-role" id="cv-role">Job title</p>
+                        <ul class="cv-contact" id="cv-contact"></ul>
+                    </div>
+                </header>
+
+                <section class="cv-section" id="section-bio">
+                    <h2>About me</h2>
+                    <!-- Requirement 6: multi-column text -->
+                    <p class="cv-bio" id="cv-bio"></p>
+                </section>
+
+                <section class="cv-section" id="section-experience">
+                    <h2>Experience</h2>
+                    <ol class="cv-list" id="cv-experience"></ol>
+                </section>
+
+                <section class="cv-section" id="section-education">
+                    <h2>Education</h2>
+                    <ol class="cv-list" id="cv-education"></ol>
+                </section>
+
+                <section class="cv-section" id="section-skills">
+                    <h2>Skills</h2>
+                    <table class="skills-table">
+                        <thead>
+                        <tr><th>Skill</th><th>Level</th></tr>
+                        </thead>
+                        <tbody id="cv-skills"></tbody>
+                    </table>
+                </section>
+
+                <section class="cv-section" id="section-tags">
+                    <h2>Languages &amp; soft skills</h2>
+                    <ul class="tag-list" id="cv-tags"></ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

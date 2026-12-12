@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fill in your details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page" data-page="form">
+    <!-- shared header, injected by layout.js -->
+    <div id="site-header" class="site-header-bar no-print"></div>
+
+    <div class="container">
+        <form id="cv-form" class="form-layout">
+            <div>
+                <fieldset>
+                    <legend>Personal details</legend>
+
+                    <div class="field photo-field">
+                        <div class="photo-preview" id="photo-preview">no photo</div>
+                        <div style="flex:1;">
+                            <label for="photo">Profile photo</label>
+                            <input type="file" id="photo" accept="image/*">
+                            <span class="hint">Optional — covers the "use of images" requirement.</span>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" placeholder="e.g. Evgeniy Aleksiev" required>
+                        </div>
+                        <div class="field">
+                            <label for="role">Job title / role</label>
+                            <input type="text" id="role" placeholder="e.g. Full-Stack Developer" required>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="aleksiev@example.com">
+                        </div>
+                        <div class="field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" placeholder="+359 88 888 8888 ">
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" placeholder="Sofia, Bulgaria">
+                        </div>
+                        <div class="field">
+                            <label for="linkedin">LinkedIn / portfolio</label>
+                            <input type="url" id="linkedin" placeholder="https://...">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="github">GitHub</label>
+                        <input type="url" id="github" placeholder="https://github.com/...">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>About me</legend>
+                    <div class="field">
+                        <label for="bio">Short introduction</label>
+                        <textarea id="bio" placeholder="A couple of sentences about you, your experience and goals..."></textarea>
+                        <span class="hint">Will display as two-column text — covers the "multi-column text" requirement.</span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Experience</legend>
+                    <div class="field">
+                        <label for="experience">One line per position</label>
+                        <textarea id="experience" placeholder="Frontend Developer – Tech Solutions – 2022–2024
+                            Junior Developer – Software Ltd – 2021–2022"></textarea>
+                        <span class="hint">Format: Role – Company – Period (separated by a dash).</span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Education</legend>
+                    <div class="field">
+                        <label for="education">One line per degree</label>
+                        <textarea id="education" placeholder="University of library studies and information technologies – Computer Science – 2026"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Skills</legend>
+                    <div id="skills-container"></div>
+                    <button type="button" class="add-row-btn" id="add-skill">+ add skill</button>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Languages &amp; soft skills</legend>
+                    <div class="field">
+                        <label for="tags">Separate with commas</label>
+                        <textarea id="tags" placeholder="English, Teamwork, Communication"></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="generate-bar">
+                    <span class="hint">Your data stays only in your browser.</span>
+                    <button type="submit" class="btn btn-accent">Generate CV</button>
+                </div>
+            </div>
+
+            <aside class="preview-pane">
+                <h2>Live preview</h2>
+                <div class="preview-card">
+                    <p class="p-name" id="pv-name">Your name</p>
+                    <p class="p-title" id="pv-role">role</p>
+                    <p class="p-contact" id="pv-contact">email · phone · location</p>
+                    <p class="p-bio" id="pv-bio">Your short introduction will appear here as you type.</p>
+                </div>
+            </aside>
+        </form>
+    </div>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
